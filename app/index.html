@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Deal Patrol — Black Friday 2026 deals, checked today</title>
+<meta name="description" content="25 Black Friday deals with prices checked on Friday, Nov 27, 2026. Every deal shows its store, sale price, usual price, discount, source and an honest verdict.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header id="masthead">
+  <div class="wrap masthead-inner">
+    <a class="brand" href="index.html">Deal&nbsp;Patrol</a>
+    <span class="masthead-tag">Black Friday 2026</span>
+    <span class="masthead-date">Prices checked Fri, Nov 27, 2026</span>
+  </div>
+</header>
+
+<main class="wrap">
+  <section id="hero">
+    <h1>The Black Friday deals actually worth your money.</h1>
+    <p class="hero-sub">Every price on this page was read today — on the store’s own product page, or in a deals source that names the store. Each deal carries its source, its check time, and an honest verdict: a new low, a strong price, or just a routine sale.</p>
+    <div id="stats" aria-label="Deal summary">
+      <div class="stat"><span class="stat-num" id="stat-deals">–</span><span class="stat-label">deals checked</span></div>
+      <div class="stat"><span class="stat-num" id="stat-save">–</span><span class="stat-label">total savings</span></div>
+      <div class="stat"><span class="stat-num" id="stat-avg">–</span><span class="stat-label">average discount</span></div>
+      <div class="stat"><span class="stat-num" id="stat-newlows">–</span><span class="stat-label">new all-time lows</span></div>
+    </div>
+  </section>
+
+  <section id="controls" aria-label="Search and filter deals">
+    <div class="control-row">
+      <label class="control search-control">
+        <span class="control-label">Search</span>
+        <input id="search" type="search" placeholder="Try “LEGO”, “Dyson”, “OLED”…" autocomplete="off">
+      </label>
+      <label class="control">
+        <span class="control-label">Category</span>
+        <select id="category">
+          <option value="all">All categories</option>
+        </select>
+      </label>
+      <label class="control">
+        <span class="control-label">Store</span>
+        <select id="store">
+          <option value="all">All stores</option>
+        </select>
+      </label>
+      <label class="control">
+        <span class="control-label">Discount at least</span>
+        <select id="mindiscount">
+          <option value="0">Any discount</option>
+          <option value="25">25% off or more</option>
+          <option value="40">40% off or more</option>
+          <option value="50">50% off or more</option>
+        </select>
+      </label>
+      <label class="control">
+        <span class="control-label">Sort by</span>
+        <select id="sort">
+          <option value="pct">Biggest discount first</option>
+          <option value="save">Biggest dollar saving first</option>
+          <option value="price">Lowest price first</option>
+          <option value="newlow">New lows first</option>
+        </select>
+      </label>
+      <label class="control check-control">
+        <input id="newlows" type="checkbox">
+        <span>New lows only</span>
+      </label>
+      <button id="reset" type="button">Reset</button>
+    </div>
+    <p id="count" aria-live="polite"></p>
+  </section>
+
+  <section id="deal-list" aria-label="Deals"></section>
+  <p id="no-results" hidden>No deals match that search. Try a different word, or press Reset.</p>
+
+  <section id="method">
+    <h2>How every price was checked</h2>
+    <ol>
+      <li><strong>Read at the store.</strong> Wherever possible the price was read on the store’s own product page on Nov 27, 2026 — two of them (the LG B6E TV and the MacBook Air) are linked straight to the Best Buy pages that show the sale price and the comparable value.</li>
+      <li><strong>Or read in a source that names the store.</strong> The rest were read in a deals source that names the store and the price — 9to5Toys, 9to5Mac, The Gadgeteer, The Mac Observer, Popular Science, CNN, Consequence or DealNews. The source is printed on every deal.</li>
+      <li><strong>Verdicts are honest, not flattering.</strong> “New low” means the lowest price ever tracked for that item. “Strong price” means a genuinely good cut, well under list. “Routine sale” means a real discount that is nothing special — the ecobee thermostat is one, and it says so.</li>
+      <li><strong>Prices move.</strong> Amazon prices in particular can change within hours — one report saw the AirTag 2 at $23 after we logged $18. Recheck the price on the store page before you buy.</li>
+    </ol>
+    <p class="method-note">“Was” is the store’s own list or comparable value at the time we checked. Deal Patrol is an independent list made on Nov 27, 2026, and is not affiliated with Amazon, Best Buy, Foot Locker, or Nike.</p>
+  </section>
+</main>
+
+<footer id="footer">
+  <div class="wrap">
+    <p>Deal Patrol · Black Friday 2026 · All prices in US dollars, checked Nov 27, 2026 (one deal Nov 26).</p>
+  </div>
+</footer>
+
+<script src="deals.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
